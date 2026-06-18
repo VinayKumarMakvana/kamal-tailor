@@ -1,0 +1,72 @@
+.contact .wrap {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+}
+
+@media (max-width: 880px) {
+  .contact .wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mb-40 {
+  margin-bottom: 40px;
+}
+
+.value-muted {
+  color: #6B655C;
+}
+
+.contact-link {
+  transition: color 0.2s;
+}
+
+.contact-link:hover {
+  color: var(--maroon);
+}
+
+.contact-ctas {
+  display: flex;
+  gap: 14px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-block {
+  margin-bottom: 28px;
+}
+
+.contact-block .label {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: var(--brass);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.contact-block .value {
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.contact-block .value a:hover {
+  color: var(--maroon);
+}
+
+.map-wrap {
+  border: 1px solid rgba(27, 25, 22, 0.15);
+  border-radius: 3px;
+  overflow: hidden;
+  height: 100%;
+  min-height: 380px;
+}
+
+.map-wrap iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  border: 0;
+  display: block;
+}

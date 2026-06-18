@@ -1,0 +1,65 @@
+.workshop {
+  background: var(--denim);
+  color: var(--cream);
+}
+
+.workshop .section-head p {
+  color: #C9D2DC;
+}
+
+.workshop .eyebrow {
+  color: var(--brass-light);
+}
+
+.workshop .eyebrow::before {
+  background: var(--brass-light);
+}
+
+.workshop-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+.workshop-photo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+.workshop-photo img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  transition: transform .4s ease;
+}
+
+.workshop-photo:hover img {
+  transform: scale(1.04);
+}
+
+.workshop-photo .cap {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 16px 18px;
+  background: linear-gradient(180deg, transparent, rgba(20, 24, 29, 0.85));
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  letter-spacing: .5px;
+  color: var(--cream);
+}
+
+.workshop-text {
+  margin-top: 44px;
+  max-width: 760px;
+  color: #D9E0E8;
+  font-size: 16px;
+}
+
+@media (max-width: 760px) {
+  .workshop-grid {
+    grid-template-columns: 1fr;
+  }
+}

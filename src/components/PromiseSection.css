@@ -1,0 +1,63 @@
+.promise {
+  background: var(--maroon);
+  color: var(--cream);
+}
+
+.promise .eyebrow {
+  color: #E8C9A8;
+}
+
+.promise .eyebrow::before {
+  background: #E8C9A8;
+}
+
+.promise h2 {
+  color: var(--cream);
+  font-size: clamp(26px, 3vw, 34px);
+  margin: 14px 0 18px;
+}
+
+.promise .wrap {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.promise-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+@media (max-width: 780px) {
+  .promise .wrap {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.promise p {
+  color: #EBD9C9;
+  font-size: 15.5px;
+}
+
+.promise-card {
+  border: 1px solid rgba(243, 234, 216, 0.3);
+  padding: 30px;
+  border-radius: 3px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 13.5px;
+  line-height: 1.85;
+  color: #F3E6D8;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.promise-card .num {
+  color: var(--brass-light);
+  font-size: 28px;
+  display: block;
+  margin-bottom: 6px;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+}

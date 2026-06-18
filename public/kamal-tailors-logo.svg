@@ -1,0 +1,79 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kamal Tailors emblem">
+  <g fill="none" stroke="#B8862F" stroke-width="1.4">
+    <circle cx="100" cy="100" r="92"/>
+    <circle cx="100" cy="100" r="68"/>
+  </g>
+  <g stroke="#B8862F" stroke-linecap="round">
+    <line x1="100.00" y1="20.00" x2="100.00" y2="8.00" stroke-width="2.2"/>
+    <line x1="108.88" y1="15.47" x2="109.62" y2="8.50" stroke-width="1.1"/>
+    <line x1="117.67" y1="16.86" x2="119.13" y2="10.01" stroke-width="1.1"/>
+    <line x1="126.27" y1="19.16" x2="128.43" y2="12.50" stroke-width="1.1"/>
+    <line x1="134.57" y1="22.35" x2="137.42" y2="15.95" stroke-width="1.1"/>
+    <line x1="140.00" y1="30.72" x2="146.00" y2="20.33" stroke-width="2.2"/>
+    <line x1="149.96" y1="31.23" x2="154.08" y2="25.57" stroke-width="1.1"/>
+    <line x1="156.88" y1="36.83" x2="161.56" y2="31.63" stroke-width="1.1"/>
+    <line x1="163.17" y1="43.12" x2="168.37" y2="38.44" stroke-width="1.1"/>
+    <line x1="168.77" y1="50.04" x2="174.43" y2="45.92" stroke-width="1.1"/>
+    <line x1="169.28" y1="60.00" x2="179.67" y2="54.00" stroke-width="2.2"/>
+    <line x1="177.65" y1="65.43" x2="184.05" y2="62.58" stroke-width="1.1"/>
+    <line x1="180.84" y1="73.73" x2="187.50" y2="71.57" stroke-width="1.1"/>
+    <line x1="183.14" y1="82.33" x2="189.99" y2="80.87" stroke-width="1.1"/>
+    <line x1="184.53" y1="91.12" x2="191.50" y2="90.38" stroke-width="1.1"/>
+    <line x1="180.00" y1="100.00" x2="192.00" y2="100.00" stroke-width="2.2"/>
+    <line x1="184.53" y1="108.88" x2="191.50" y2="109.62" stroke-width="1.1"/>
+    <line x1="183.14" y1="117.67" x2="189.99" y2="119.13" stroke-width="1.1"/>
+    <line x1="180.84" y1="126.27" x2="187.50" y2="128.43" stroke-width="1.1"/>
+    <line x1="177.65" y1="134.57" x2="184.05" y2="137.42" stroke-width="1.1"/>
+    <line x1="169.28" y1="140.00" x2="179.67" y2="146.00" stroke-width="2.2"/>
+    <line x1="168.77" y1="149.96" x2="174.43" y2="154.08" stroke-width="1.1"/>
+    <line x1="163.17" y1="156.88" x2="168.37" y2="161.56" stroke-width="1.1"/>
+    <line x1="156.88" y1="163.17" x2="161.56" y2="168.37" stroke-width="1.1"/>
+    <line x1="149.96" y1="168.77" x2="154.08" y2="174.43" stroke-width="1.1"/>
+    <line x1="140.00" y1="169.28" x2="146.00" y2="179.67" stroke-width="2.2"/>
+    <line x1="134.57" y1="177.65" x2="137.42" y2="184.05" stroke-width="1.1"/>
+    <line x1="126.27" y1="180.84" x2="128.43" y2="187.50" stroke-width="1.1"/>
+    <line x1="117.67" y1="183.14" x2="119.13" y2="189.99" stroke-width="1.1"/>
+    <line x1="108.88" y1="184.53" x2="109.62" y2="191.50" stroke-width="1.1"/>
+    <line x1="100.00" y1="180.00" x2="100.00" y2="192.00" stroke-width="2.2"/>
+    <line x1="91.12" y1="184.53" x2="90.38" y2="191.50" stroke-width="1.1"/>
+    <line x1="82.33" y1="183.14" x2="80.87" y2="189.99" stroke-width="1.1"/>
+    <line x1="73.73" y1="180.84" x2="71.57" y2="187.50" stroke-width="1.1"/>
+    <line x1="65.43" y1="177.65" x2="62.58" y2="184.05" stroke-width="1.1"/>
+    <line x1="60.00" y1="169.28" x2="54.00" y2="179.67" stroke-width="2.2"/>
+    <line x1="50.04" y1="168.77" x2="45.92" y2="174.43" stroke-width="1.1"/>
+    <line x1="43.12" y1="163.17" x2="38.44" y2="168.37" stroke-width="1.1"/>
+    <line x1="36.83" y1="156.88" x2="31.63" y2="161.56" stroke-width="1.1"/>
+    <line x1="31.23" y1="149.96" x2="25.57" y2="154.08" stroke-width="1.1"/>
+    <line x1="30.72" y1="140.00" x2="20.33" y2="146.00" stroke-width="2.2"/>
+    <line x1="22.35" y1="134.57" x2="15.95" y2="137.42" stroke-width="1.1"/>
+    <line x1="19.16" y1="126.27" x2="12.50" y2="128.43" stroke-width="1.1"/>
+    <line x1="16.86" y1="117.67" x2="10.01" y2="119.13" stroke-width="1.1"/>
+    <line x1="15.47" y1="108.88" x2="8.50" y2="109.62" stroke-width="1.1"/>
+    <line x1="20.00" y1="100.00" x2="8.00" y2="100.00" stroke-width="2.2"/>
+    <line x1="15.47" y1="91.12" x2="8.50" y2="90.38" stroke-width="1.1"/>
+    <line x1="16.86" y1="82.33" x2="10.01" y2="80.87" stroke-width="1.1"/>
+    <line x1="19.16" y1="73.73" x2="12.50" y2="71.57" stroke-width="1.1"/>
+    <line x1="22.35" y1="65.43" x2="15.95" y2="62.58" stroke-width="1.1"/>
+    <line x1="30.72" y1="60.00" x2="20.33" y2="54.00" stroke-width="2.2"/>
+    <line x1="31.23" y1="50.04" x2="25.57" y2="45.92" stroke-width="1.1"/>
+    <line x1="36.83" y1="43.12" x2="31.63" y2="38.44" stroke-width="1.1"/>
+    <line x1="43.12" y1="36.83" x2="38.44" y2="31.63" stroke-width="1.1"/>
+    <line x1="50.04" y1="31.23" x2="45.92" y2="25.57" stroke-width="1.1"/>
+    <line x1="60.00" y1="30.72" x2="54.00" y2="20.33" stroke-width="2.2"/>
+    <line x1="65.43" y1="22.35" x2="62.58" y2="15.95" stroke-width="1.1"/>
+    <line x1="73.73" y1="19.16" x2="71.57" y2="12.50" stroke-width="1.1"/>
+    <line x1="82.33" y1="16.86" x2="80.87" y2="10.01" stroke-width="1.1"/>
+    <line x1="91.12" y1="15.47" x2="90.38" y2="8.50" stroke-width="1.1"/>
+  </g>
+
+  <!-- lotus mark, nodding to "Kamal" (lotus) -->
+  <g transform="translate(100,54)" fill="#7A2A2A">
+    <path d="M0,14 C-2,6 -7,-2 -15,-6 C-16,2 -12,11 0,14 Z"/>
+    <path d="M0,14 C-1.5,4 -1.5,-8 0,-16 C1.5,-8 1.5,4 0,14 Z"/>
+    <path d="M0,14 C2,6 7,-2 15,-6 C16,2 12,11 0,14 Z"/>
+  </g>
+
+  <text x="100" y="125" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="54" fill="currentColor">KT</text>
+
+  <text x="100" y="153" text-anchor="middle" font-family="'IBM Plex Mono', monospace" font-size="9.5" letter-spacing="2.5" fill="currentColor">TAILORS &#183; JULMI</text>
+</svg>
